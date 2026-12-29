@@ -1,6 +1,7 @@
 ---
 slug: ja-jp/real-world-development/vscode
-title: "VS Code"
+title: "Visual Studio Code"
+description: "エージェントモード、MCP、カスタムエージェントを使って、VS Code と GitHub Copilot でフィルター機能を構築し、確認します。"
 authors:
   - geektrainer
 lastUpdated: 2026-06-30

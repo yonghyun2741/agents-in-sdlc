@@ -83,6 +83,6 @@ GitHub Copilot app 是一款桌面应用，作为 Copilot 和 GitHub 的中央�
 
 [next-lesson]: ../1-install-copilot-app/
 [nodejs]: https://nodejs.org/
-[node-download]: https://nodejs.org/en/download
+[node-download]: https://nodejs.org/download
 [template-repository]: https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-template-repository
 [about-copilot-app]: https://docs.github.com/copilot/concepts/agents/github-copilot-app
